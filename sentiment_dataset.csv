@@ -1,0 +1,36 @@
+Text,Sentiment
+"I love this product","Positive"
+"This is amazing","Positive"
+"I feel very happy today","Positive"
+"This is the worst experience","Negative"
+"I hate this","Negative"
+"Very disappointing","Negative"
+"It's okay, not bad","Neutral"
+"I feel nothing special","Neutral"
+"Average performance","Neutral"
+
+
+data = {
+    'Text': [
+        "I love this product",
+        "This is amazing",
+        "I feel very happy today",
+        "This is the worst experience",
+        "I hate this",
+        "Very disappointing",
+        "It's okay, not bad",
+        "I feel nothing special",
+        "Average performance"
+    ],
+    'Sentiment': [
+        "Positive",
+        "Positive",
+        "Positive",
+        "Negative",
+        "Negative",
+        "Negative",
+        "Neutral",
+        "Neutral",
+        "Neutral"
+    ]
+}
